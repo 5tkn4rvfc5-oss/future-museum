@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>متحف المستقبل الرقمي | 2075</title>
+<style>
+:root{--navy:#071629;--blue:#122b4a;--cyan:#68e1f5;--violet:#a78bfa;--white:#f4f8ff;--muted:#b9c8dc}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 80% 0,#203b68 0,transparent 34%),linear-gradient(135deg,#061222,#101c39 60%,#211b45);color:var(--white);line-height:1.8}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff20}
+.logo{font-weight:800;color:var(--cyan);letter-spacing:.5px}.nav a{color:#dceaff;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{padding:70px 7% 55px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.tag{display:inline-block;border:1px solid #68e1f577;color:var(--cyan);padding:4px 14px;border-radius:30px;font-size:13px}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.3;margin:18px 0}h1 span{color:var(--cyan)}.hero p{color:var(--muted);max-width:620px}
+.hero-art{background:linear-gradient(145deg,#16365a,#392a67);border:1px solid #9edcff55;border-radius:28px;padding:18px;box-shadow:0 20px 60px #0006}
+.hero-art svg{width:100%;height:auto;display:block}
+.btn{border:0;border-radius:12px;padding:12px 22px;background:linear-gradient(90deg,#55d9ee,#a78bfa);color:#081629;font-weight:800;cursor:pointer;font-size:15px}
+section{padding:35px 7%}.section-head{text-align:center;margin-bottom:25px}.section-head h2{font-size:30px;margin:0}.section-head p{color:var(--muted);margin:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(145deg,#142b49dd,#1a2141dd);border:1px solid #a6dfff33;border-radius:20px;overflow:hidden;box-shadow:0 10px 35px #0003}
+.illustration{height:155px;background:linear-gradient(135deg,#193d61,#42346c);display:grid;place-items:center}.illustration svg{width:90%;height:135px}
+.card-content{padding:18px}.card h3{margin:0 0 6px;color:#8eeaff}.card p{margin:0 0 14px;color:#c3d0e2;font-size:14px}
+.card button{width:100%}
+.detail{display:none;margin:25px auto 0;max-width:900px;background:#101f39;border:1px solid #68e1f566;border-radius:22px;padding:24px}
+.detail.active{display:block}.detail h2{color:var(--cyan);margin-top:0}.detail ul{padding-right:22px;color:#d5e1f1}
+.detail-art{float:left;width:210px;max-width:40%;margin:0 15px 10px 0}
+.quiz{max-width:760px;margin:auto;background:#142744;border:1px solid #a78bfa66;border-radius:20px;padding:22px}
+.question{padding:12px 0;border-bottom:1px solid #ffffff20}.question label{display:block;color:#dce8f8;margin:5px 0;cursor:pointer}
+.result{font-weight:bold;color:var(--cyan);margin-top:12px}
+footer{text-align:center;padding:28px;color:#9fb1ca;border-top:1px solid #ffffff1a;margin-top:35px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:40px}.grid{grid-template-columns:1fr 1fr}.nav{display:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}header{padding:18px 5%}.hero,section{padding-left:5%;padding-right:5%}.detail-art{float:none;max-width:100%;width:100%}}
+</style>
+</head>
+<body>
+<header><div class="logo">✦ متحف المستقبل الرقمي</div><nav class="nav"><a href="#sections">أقسام المتحف</a><a href="#quiz">اختبري معلوماتك</a></nav></header>
+<main>
+<div class="hero">
+<div><span class="tag">رحلة إلى عام 2075</span><h1>اكتشفي عالمًا<br><span>يصنعه المستقبل</span></h1><p>مرحبًا بكِ في متحف المستقبل الرقمي؛ رحلة تفاعلية نتعرّف فيها على التقنيات التي قد تغيّر طريقة عيشنا وتعلّمنا وتنقّلنا، وكيف يمكن أن تجعل عالمنا أكثر استدامة.</p><a href="#sections"><button class="btn">ابدئي الرحلة ←</button></a></div>
+<div class="hero-art"><svg viewBox="0 0 520 330" role="img" aria-label="مدينة مستقبلية"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#65dff4"/><stop offset="1" stop-color="#594b9a"/></linearGradient></defs><circle cx="385" cy="75" r="40" fill="#b8f6ff" opacity=".9"/><path d="M0 260L75 190 125 225 195 130 260 220 330 155 400 220 470 165 520 220V330H0Z" fill="#172e58"/><g fill="#4d80b5" stroke="#8eeaff" stroke-width="2"><path d="M50 260V150h65v110M135 260V95h78v165M240 260V170h60v90M325 260V115h75v145M420 260V180h55v80"/></g><g fill="#a9f4ff"><path d="M65 170h10v12H65zm25 0h10v12H90zm-25 25h10v12H65zm80-80h12v13h-12zm25 0h12v13h-12zm-25 27h12v13h-12zm25 0h12v13h-12zm140 10h12v13h-12zm25 0h12v13h-12zm-25 25h12v13h-12z"/></g><path d="M0 265Q130 240 260 270T520 260V330H0Z" fill="#0a1c35"/><path d="M210 295h100" stroke="#68e1f5" stroke-width="4" stroke-linecap="round"/></svg></div>
+</div>
+<section id="sections"><div class="section-head"><h2>أقسام المتحف</h2><p>اختاري قسمًا واضغطي «اكتشفي المزيد» لبدء الاستكشاف</p></div>
+<div class="grid">
+<article class="card"><div class="illustration"><svg viewBox="0 0 300 150"><path d="M15 130h270" stroke="#8eeaff" stroke-width="3"/><g fill="#3b77a4" stroke="#9cecff" stroke-width="2"><path d="M35 130V55h48v75M100 130V25h65v105M185 130V70h40v60M238 130V42h35v88"/></g><g fill="#b9f7ff"><path d="M47 68h8v10h-8zm17 0h8v10h-8zm48-28h10v10h-10zm20 0h10v10h-10zm-20 20h10v10h-10zm20 0h10v10h-10z"/></g></svg></div><div class="card-content"><h3>المدن الذكية</h3><p>مدن تستخدم التقنية لتحسين الخدمات وجودة الحياة.</p><button class="btn" onclick="show('city')">اكتشفي المزيد</button></div></article>
+<article class="card"><div class="illustration"><svg viewBox="0 0 300 150"><circle cx="150" cy="75" r="48" fill="none" stroke="#8eeaff" stroke-width="3"/><path d="M150 28v94M103 75h94M117 42l66 66m0-66-66 66" stroke="#8eeaff" stroke-width="3"/><circle cx="150" cy="75" r="17" fill="#a78bfa"/><g fill="#d7faff"><circle cx="150" cy="18" r="5"/><circle cx="207" cy="75" r="5"/><circle cx="150" cy="132" r="5"/><circle cx="93" cy="75" r="5"/></g></svg></div><div class="card-content"><h3>الذكاء الاصطناعي</h3><p>أنظمة تتعلم من البيانات وتساعد الإنسان في مهام متعددة.</p><button class="btn" onclick="show('ai')">اكتشفي المزيد</button></div></article>
+<article class="card"><div class="illustration"><svg viewBox="0 0 300 150"><path d="M35 112h230" stroke="#8eeaff" stroke-width="3"/><path d="M75 95l22-35h105l28 35v17H75Z" fill="#5e7fc1" stroke="#a8edff" stroke-width="3"/><circle cx="112" cy="113" r="13" fill="#101c38" stroke="#8eeaff" stroke-width="4"/><circle cx="203" cy="113" r="13" fill="#101c38" stroke="#8eeaff" stroke-width="4"/><path d="M115 60l20-22h45l22 22" fill="none" stroke="#a8edff" stroke-width="3"/></svg></div><div class="card-content"><h3>وسائل النقل</h3><p>وسائل أكثر كفاءة وذكاءً للانتقال بين الأماكن.</p><button class="btn" onclick="show('transport')">اكتشفي المزيد</button></div></article>
+<article class="card"><div class="illustration"><svg viewBox="0 0 300 150"><path d="M70 115V50h160v65Z" fill="#355f9c" stroke="#9cecff" stroke-width="3"/><path d="M90 70h120M90 88h80" stroke="#bdf7ff" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="35" r="16" fill="#a78bfa"/><path d="M150 51v18" stroke="#a78bfa" stroke-width="5"/></svg></div><div class="card-content"><h3>التعليم</h3><p>تجارب تعلم تفاعلية تناسب احتياجات كل طالب.</p><button class="btn" onclick="show('education')">اكتشفي المزيد</button></div></article>
+<article class="card"><div class="illustration"><svg viewBox="0 0 300 150"><path d="M150 125V60" stroke="#9cecff" stroke-width="5"/><path d="M150 83Q80 88 90 35Q140 30 150 70Q160 30 210 35Q220 88 150 83Z" fill="#58cfae" stroke="#b4ffe5" stroke-width="3"/><path d="M40 125h220" stroke="#8eeaff" stroke-width="3"/><circle cx="65" cy="42" r="17" fill="#a78bfa"/></svg></div><div class="card-content"><h3>البيئة المستدامة</h3><p>حلول تحافظ على الموارد وتقلل الأثر البيئي.</p><button class="btn" onclick="show('environment')">اكتشفي المزيد</button></div></article>
+<article class="card"><div class="illustration"><svg viewBox="0 0 300 150"><path d="M150 22l72 28v48q-25 34-72 45Q103 132 78 98V50Z" fill="#385d9a" stroke="#9cecff" stroke-width="3"/><path d="M115 77l23 22 49-52" fill="none" stroke="#baf8ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="card-content"><h3>تخيّلي المستقبل</h3><p>تأملي كيف يمكن للأفكار أن تصنع غدًا أفضل.</p><button class="btn" onclick="show('imagine')">اكتشفي المزيد</button></div></article>
+</div>
+<div class="detail" id="detail"><button class="btn" onclick="hide()">العودة إلى الأقسام</button><div id="detailContent"></div></div>
+</section>
+<section id="quiz"><div class="section-head"><h2>اختبري معلوماتك</h2><p>اختاري الإجابة الصحيحة ثم اعرفي نتيجتك</p></div><div class="quiz">
+<div class="question"><b>1. ما الهدف من المدن الذكية؟</b><label><input type="radio" name="q1" value="a"> زيادة الازدحام</label><label><input type="radio" name="q1" value="b"> تحسين الخدمات وجودة الحياة</label></div>
+<div class="question"><b>2. يعتمد الذكاء الاصطناعي غالبًا على:</b><label><input type="radio" name="q2" value="a"> البيانات والتعلم منها</label><label><input type="radio" name="q2" value="b"> التخمين دون معلومات</label></div>
+<div class="question"><b>3. أي خيار يدعم الاستدامة؟</b><label><input type="radio" name="q3" value="a"> هدر الماء</label><label><input type="radio" name="q3" value="b"> استخدام الطاقة المتجددة</label></div>
+<button class="btn" onclick="grade()">اعرضي النتيجة</button><div class="result" id="result"></div>
+</div></section>
+</main><footer>✦ متحف المستقبل الرقمي — رحلة معرفية إلى عام 2075</footer>
+<script>
+const data={
+city:{title:"المدن الذكية",text:"المدينة الذكية هي مدينة توظّف التقنيات والبيانات لتحسين الخدمات اليومية، مثل إدارة المرور والطاقة والمياه والنفايات. ويمكن لأجهزة الاستشعار أن ترصد الازدحام أو استهلاك الطاقة، فتساعد الجهات المختصة على اتخاذ قرارات أفضل.",points:["إشارات مرور تتكيف مع حركة المركبات.","إنارة شوارع موفرة للطاقة تعمل وفق الحاجة.","أنظمة تتابع جودة الهواء واستهلاك المياه.","خدمات رقمية تسهّل الوصول إلى المرافق العامة."],caption:"تصور فني لمدينة ذكية مترابطة."},
+ai:{title:"الذكاء الاصطناعي",text:"الذكاء الاصطناعي مجال في علوم الحاسب يطوّر أنظمة تنفذ مهامًا تحتاج عادةً إلى قدرات بشرية مثل فهم اللغة والتعرف على الصور واكتشاف الأنماط. وتختلف نتائج الأنظمة بحسب جودة البيانات وطريقة تصميمها.",points:["يساعد الأطباء في تحليل الصور الطبية مع بقاء القرار للمختص.","يدعم الترجمة والتعلم وتسهيل الوصول للمعلومات.","يساعد في التنبؤ بالاستهلاك وتنظيم الموارد.","يجب استخدامه بمسؤولية والتحقق من مخرجاته."],caption:"تصور لشبكة ذكية تربط البيانات."},
+transport:{title:"وسائل النقل",text:"قد تتطور وسائل النقل لتصبح أكثر اتصالًا وكفاءة، مع أنظمة تساعد على تنظيم الرحلات وتقليل استهلاك الطاقة. ويعتمد نجاح هذه الحلول على السلامة والبنية التحتية والتخطيط الجيد.",points:["مركبات كهربائية تقلل الانبعاثات أثناء التشغيل.","أنظمة ملاحة تختار مسارات أكثر كفاءة.","قطارات سريعة تربط المدن.","تقنيات مساعدة للسائق تعزز السلامة."],caption:"تصور لوسيلة نقل مستقبلية."},
+education:{title:"التعليم",text:"يمكن للتقنيات الرقمية أن تجعل التعلم أكثر تفاعلًا، إذ تتيح محاكاة التجارب والرحلات الافتراضية ومصادر تعليمية تناسب سرعة تقدم المتعلم. ويظل دور المعلم أساسيًا في التوجيه وبناء التفكير.",points:["مختبرات افتراضية لتجربة المفاهيم العلمية.","محتوى تفاعلي يوضح الأفكار الصعبة.","أدوات مساعدة تراعي اختلاف احتياجات الطلاب.","مشاريع تعاونية تجمع طلابًا من أماكن مختلفة."],caption:"تصور لمساحة تعلم رقمية."},
+environment:{title:"البيئة المستدامة",text:"الاستدامة تعني استخدام الموارد بطريقة تلبي احتياجات الحاضر مع الحفاظ على قدرة الأجيال القادمة على تلبية احتياجاتها. وتجمع الحلول المستدامة بين حماية البيئة وكفاءة استخدام الموارد.",points:["الاعتماد على الطاقة الشمسية وطاقة الرياح.","إعادة تدوير المواد وتقليل النفايات.","ترشيد استهلاك الماء وإعادة استخدامه عند ملاءمة ذلك.","زيادة المساحات الخضراء وحماية التنوع الحيوي."],caption:"تصور لحلول بيئية مستدامة."},
+imagine:{title:"تخيّلي المستقبل",text:"المستقبل ليس شكلًا واحدًا محددًا؛ بل مجموعة احتمالات تتأثر باختياراتنا اليوم. تساعدنا الأسئلة والابتكار والعمل الجماعي على تخيل حلول للتحديات وصناعة مستقبل أفضل.",points:["ما المشكلة التي تتمنين حلها بالتقنية؟","كيف يمكن جعل مدينتك أكثر ملاءمة للناس؟","ما المورد الذي ينبغي المحافظة عليه؟","ابدئي بفكرة صغيرة، ثم اختبريها وطوريها."],caption:"أفكار اليوم قد تصبح حلول الغد."}
+};
+function show(key){const d=data[key];document.getElementById('detailContent').innerHTML=`<h2>${d.title}</h2><p>${d.text}</p><h3>أبرز الأفكار</h3><ul>${d.points.map(x=>`<li>${x}</li>`).join('')}</ul><p style="color:#8eeaff">✦ ${d.caption}</p>`;document.getElementById('detail').classList.add('active');document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'start'})}
+function hide(){document.getElementById('detail').classList.remove('active');document.getElementById('sections').scrollIntoView({behavior:'smooth'})}
+function grade(){let n=0;if(document.querySelector('input[name=q1]:checked')?.value==='b')n++;if(document.querySelector('input[name=q2]:checked')?.value==='a')n++;if(document.querySelector('input[name=q3]:checked')?.value==='b')n++;document.getElementById('result').textContent=`نتيجتك: ${n} من 3`; }
+</script></body></html>
